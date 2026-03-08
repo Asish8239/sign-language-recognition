@@ -1,0 +1,21 @@
+tensorflow==2.20.0
+opencv-python
+numpy
+matplotlib
+scikit-learn
+h5py
+
+
+
+
+🧠 Notes (important but short)
+
+tensorflow==2.20.0 → matches your trained model
+
+opencv-python → webcam & image handling
+
+numpy → preprocessing
+
+h5py → required for .h5 model loading
+
+matplotlib, scikit-learn → safe academic dependencies (no harm)
